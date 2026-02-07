@@ -1,0 +1,2 @@
+Avg keyword score: 0.667
+Avg sources count: 3.00

@@ -1,0 +1,6 @@
+id,question,score,sources_count,answer_preview
+q1,What is this document about?,1.0,3,"This document is about Amazon Textract, a service that automatically extracts text, handwriting, and data from scanned documents using AI and ML.  SOURCES: • AWS Certified Cloud Pr..."
+q2,What is Amazon EC2?,0.333,3,Amazon EC2 = Elastic Compute Cloud = Infrastructure as a Service.  SOURCES: • [SOURCE: AWS Certified Cloud Practitioner Slides v40.pdf | page 60 | chunk 0] • [SOURCE: AWS Certified...
+q3,What is Amazon S3 used for?,0.333,3,"Amazon S3 is one of the main building blocks of AWS and is used as ""infinitely scaling"" storage. Many websites use it as a backbone, and many AWS services integrate with it.  SOURC..."
+q4,What is IAM and what is it used for?,0.667,3,"Identity and Access Management (IAM) is used to manage access to AWS resources. It provides a way to securely control who has access to which AWS services, APIs, and data.  SOURCES..."
+q5,What is the shared responsibility model?,1.0,3,"The shared responsibility model is a concept where AWS is responsible for the security of the cloud infrastructure, while the customer is responsible for securing their application..."

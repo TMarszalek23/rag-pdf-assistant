@@ -1,0 +1,96 @@
+{
+  "documents_count": 1,
+  "documents": [
+    "AWS Certified Cloud Practitioner Slides v40.pdf"
+  ],
+  "chunks_count": 693,
+  "total_characters": 240580,
+  "chunk_length": {
+    "min": 1,
+    "max": 878,
+    "avg": 347.15728715728716
+  },
+  "top_terms": [
+    [
+      "stephane",
+      1054
+    ],
+    [
+      "maarek",
+      1054
+    ],
+    [
+      "aws",
+      816
+    ],
+    [
+      "com",
+      601
+    ],
+    [
+      "not",
+      591
+    ],
+    [
+      "www",
+      547
+    ],
+    [
+      "datacumulus",
+      528
+    ],
+    [
+      "distribution",
+      527
+    ],
+    [
+      "amazon",
+      285
+    ],
+    [
+      "data",
+      245
+    ],
+    [
+      "cloud",
+      190
+    ],
+    [
+      "service",
+      178
+    ],
+    [
+      "instance",
+      172
+    ],
+    [
+      "can",
+      161
+    ],
+    [
+      "access",
+      139
+    ],
+    [
+      "security",
+      135
+    ],
+    [
+      "use",
+      127
+    ],
+    [
+      "instances",
+      117
+    ],
+    [
+      "services",
+      116
+    ],
+    [
+      "application",
+      106
+    ]
+  ],
+  "vocab_size": 3278
+}

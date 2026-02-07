@@ -1,0 +1,7 @@
+[
+  {"id":"q1","question":"What is this document about?","expected_keywords":["aws","cloud","service"]},
+  {"id":"q2","question":"What is Amazon EC2?","expected_keywords":["compute","virtual","instance"]},
+  {"id":"q3","question":"What is Amazon S3 used for?","expected_keywords":["storage","object","bucket"]},
+  {"id":"q4","question":"What is IAM and what is it used for?","expected_keywords":["identity","access","permissions"]},
+  {"id":"q5","question":"What is the shared responsibility model?","expected_keywords":["customer","aws","responsibility"]}
+]

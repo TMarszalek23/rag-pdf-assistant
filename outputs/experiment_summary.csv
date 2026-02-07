@@ -1,0 +1,5 @@
+model,prompt,retriever,avg_latency_sec,avg_sources,avg_answer_len,n
+llama3,strict,similarity,28.112000000000002,3.0,361.2,5
+llama3,fewshot,mmr,28.594,3.0,389.4,5
+mistral,strict,similarity,33.722,3.0,392.8,5
+mistral,fewshot,mmr,34.398,3.0,471.2,5
